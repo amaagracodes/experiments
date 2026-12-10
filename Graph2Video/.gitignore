@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Env and secrets
+.env
+.env.*
+!.env.local.example
+
+# Logs and OS files
+*.log
+.DS_Store

@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+dspy
+pydantic
